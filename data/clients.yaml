@@ -1,0 +1,41 @@
+# Client logos. Nothing here is shown until show is true.
+# Set show to true only with written permission from that client, and only for real engagements.
+# These names were taken from the old deckbyte.in page and have not been verified.
+clients:
+  - name: Mind 47 Academy
+    logo: /static/images/clients/mind-47-academy.svg
+    show: false
+    permission_confirmed: false
+  - name: Q Metals
+    logo: /static/images/clients/q-metals.svg
+    show: false
+    permission_confirmed: false
+  - name: Verizon
+    logo: /static/images/clients/verizon.svg
+    show: false
+    permission_confirmed: false
+    note: Confirm this is a real engagement before ever showing this logo.
+  - name: Arabian Tradelinks
+    logo: /static/images/clients/arabian-tradelinks.svg
+    show: false
+    permission_confirmed: false
+  - name: Caters
+    logo: /static/images/clients/caters.svg
+    show: false
+    permission_confirmed: false
+  - name: Icnovo
+    logo: /static/images/clients/icnovo.svg
+    show: false
+    permission_confirmed: false
+  - name: Bento Academy
+    logo: /static/images/clients/bento-academy.svg
+    show: false
+    permission_confirmed: false
+  - name: Melvin Arts
+    logo: /static/images/clients/melvin-arts.svg
+    show: false
+    permission_confirmed: false
+  - name: KT Group
+    logo: /static/images/clients/kt-group.svg
+    show: false
+    permission_confirmed: false

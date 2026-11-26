@@ -1,0 +1,42 @@
+# Navigation. Service names are never listed here, they come from content/services/.
+header:
+  - label: Home
+    href: /
+  - label: Services
+    href: /services/
+    children_from: services
+  - label: Work
+    href: /work/
+    requires: work          # hidden until at least one published case study exists
+  - label: About
+    href: /about/
+  - label: Blog
+    href: /blog/
+
+header_cta:
+  label: Get a quote
+  href: /contact/
+
+footer:
+  columns:
+    - heading: Services
+      children_from: services
+    - heading: Company
+      links:
+        - label: About
+          href: /about/
+        - label: Work
+          href: /work/
+          requires: work
+        - label: Blog
+          href: /blog/
+        - label: Contact
+          href: /contact/
+    - heading: Legal
+      links:
+        - label: Privacy policy
+          href: /privacy-policy/
+        - label: Terms
+          href: /terms/
+  blurb: Web development and design from Kodungallur, Thrissur, Kerala.
+  copyright: "Copyright {{ year }} {{ site.legal_name }}. All rights reserved."

@@ -1,0 +1,25 @@
+# People shown on the about page. Entries with show: false are skipped.
+team:
+  - slug: noufal
+    name: Mohammed Noufal
+    role: Co-founder, technology and design
+    bio: Noufal designs and builds websites and web applications. He began as a graphic designer, has six years of design work behind him, and now writes the code as well, mostly in Python and JavaScript.
+    photo: /static/images/team/noufal.webp
+    links:
+      github: https://github.com/noufalkdlr
+      website: https://noufal.me
+    show: true
+  - slug: cofounder-two
+    name: Uvais
+    role: Co-founder
+    bio: ""            # CONFIRM full name, role and a short bio
+    photo: ""
+    links: {}
+    show: false
+  - slug: cofounder-three
+    name: ""           # CONFIRM
+    role: Co-founder
+    bio: ""
+    photo: ""
+    links: {}
+    show: false

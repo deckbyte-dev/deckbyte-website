@@ -1,0 +1,66 @@
+# Site wide settings. Templates read these as `site.*`.
+# Content files may also use tokens such as {{ site.email }} in body text.
+# Anything marked CONFIRM must be checked by the owner before launch.
+
+[site]
+name = "Deckbyte"
+legal_name = "Deckbyte Technologies"
+url = "https://deckbyte.in"
+tagline = "Web development and design from Kodungallur, Kerala"
+language = "en-IN"
+locale = "en_IN"
+theme_color = "#000000"                        # browser UI colour, change if the design needs another
+founded_year = ""                              # CONFIRM, leave empty to hide
+
+[brand]
+# Taken from the logo file. Design decisions on how to use them come from the owner.
+crimson = "#CC0E4E"
+black = "#000000"
+white = "#FFFFFF"
+font_sans = "Geist"
+font_mono = "Geist Mono"
+logo = "/static/images/brand/logo.svg"            # for light backgrounds
+logo_on_dark = "/static/images/brand/logo-white.svg"
+icon = "/static/images/brand/icon.svg"
+
+[contact]
+email = "info@deckbyte.in"
+phone_display = "+91 95628 66814"
+phone_e164 = "+919562866814"
+whatsapp_url = "https://wa.me/919562866814"
+whatsapp_message = "Hi Deckbyte, I would like to talk about a project."
+hours = ""                                     # CONFIRM, example "Monday to Saturday, 9:30 am to 6 pm"
+
+[address]
+street = ""                                    # CONFIRM, leave empty if the team works remotely
+locality = "Kodungallur"
+district = "Thrissur"
+region = "Kerala"
+postal_code = "680666"
+country = "IN"
+show_full_address = false                      # set true only when a public street address is confirmed
+map_url = ""                                   # CONFIRM, Google Maps link or Google Business Profile link
+
+[social]
+instagram = "https://www.instagram.com/deckbyte.in"   # CONFIRM handle
+x = "https://x.com/deckbyte"                          # CONFIRM handle
+dribbble = ""                                         # CONFIRM, the old site had a mistyped dribble.com link
+linkedin = ""
+github = "https://github.com/deckbyte-dev"            # CONFIRM org is created and public
+youtube = ""
+
+[analytics]
+cloudflare_web_analytics_token = ""            # fill in after creating the property
+search_console_verification = ""               # meta tag content from Google Search Console
+
+[form]
+provider = "web3forms"                         # web3forms | formspree | cloudflare-function
+endpoint = ""                                  # fill in when the provider account exists
+access_key = ""
+turnstile_site_key = ""                        # optional spam protection
+
+[build]
+posts_per_page = 9
+publish_future_posts = false                   # future dated posts stay hidden until their date
+minify_html = true
+default_og_image = "/static/images/og/default.png"

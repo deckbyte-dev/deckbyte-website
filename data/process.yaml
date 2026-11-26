@@ -1,0 +1,14 @@
+# The project steps shown on the home page and the about page.
+steps:
+  - title: Talk
+    text: We start with a call or a WhatsApp chat. You tell us what the business does, who your customers are and what you want the site to do. We ask a lot of questions.
+  - title: Plan
+    text: We write down the pages, the features and the timeline, then send a fixed quote. Nothing starts until you agree to it.
+  - title: Design
+    text: You see the design before any code is written, first for phones, then for larger screens. We change it until you are happy.
+  - title: Build
+    text: We build the site, connect payments or bookings if you need them, and set up the technical side of search. You get a private link to follow progress.
+  - title: Launch
+    text: We test on real phones and browsers, move the site to your domain and hosting, and check that search engines can find it.
+  - title: Look after
+    text: After launch we fix problems, update content and handle renewals. You can take a monthly care plan, or simply call us when something comes up.

@@ -1,0 +1,18 @@
+[project]
+name = "deckbyte-web"
+version = "0.1.0"
+description = "Static marketing site for Deckbyte"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "jinja2>=3.1",
+    "markdown>=3.6",
+    "python-frontmatter>=1.1",
+    "pyyaml>=6.0",
+    "pygments>=2.17",
+]
+
+# Stops Cloudflare's `pip install .` from treating static/, content/ and
+# templates/ as installable packages.
+[tool.setuptools]
+py-modules = []

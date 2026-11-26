@@ -1,0 +1,12 @@
+dist/
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.egg-info/
+.DS_Store
+.vscode/
+.idea/
+*.swp
+.env
+.claude/
