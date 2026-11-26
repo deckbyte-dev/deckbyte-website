@@ -5,10 +5,10 @@ submit_label: Send message
 fields:
   - { name: name, label: Your name, type: text, required: true, autocomplete: name }
   - { name: email, label: Email address, type: email, required: true, autocomplete: email }
-  - { name: phone, label: Phone or WhatsApp number, type: tel, required: false, autocomplete: tel, help: Optional, but it helps if you prefer a call }
+  - { name: phone, label: Phone or WhatsApp number, type: tel, required: false, autocomplete: tel, help: "Optional, but it helps if you prefer a call" }
   - { name: business, label: Business name, type: text, required: false, autocomplete: organization }
   - { name: service, label: What do you need, type: select, required: true }
-  - { name: message, label: Tell us about your project, type: textarea, required: true, rows: 6, help: What does the business do, and what should the website or app help you achieve }
+  - { name: message, label: Tell us about your project, type: textarea, required: true, rows: 6, help: "What does the business do, and what should the website or app help you achieve" }
 service_options:
   - Website development
   - E-commerce website or online store

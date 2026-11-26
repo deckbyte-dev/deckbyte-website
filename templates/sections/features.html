@@ -1,0 +1,26 @@
+{% from "partials/macros.html" import eyebrow, mark %}
+<section class="section features">
+  <div class="wrap">
+    <div class="head" data-reveal>
+      {{ eyebrow(s.meta.get('eyebrow')) }}
+      <h2 class="title">{{ s.meta.heading|words }}</h2>
+      {% if s.meta.get('intro') %}<p class="lead">{{ s.meta.intro }}</p>{% endif %}
+    </div>
+    <ul class="bento bento-{{ s.meta['items']|length }}">
+      {% for item in s.meta['items'] %}
+      {% set kind = loop.index0 % 5 %}
+      <li class="cell" data-reveal data-spot style="--i:{{ loop.index0 % 3 }}">
+        <div class="viz viz-{{ kind }}" aria-hidden="true">
+          {% if kind == 0 %}<i></i><i></i><b></b><b></b>
+          {% elif kind == 1 %}{% for n in range(7) %}<i style="--n:{{ n }}"></i>{% endfor %}
+          {% elif kind == 2 %}<i></i><span>{{ mark() }}</span><i></i>
+          {% elif kind == 3 %}<span><i></i><i></i><i></i><i></i><b></b></span>
+          {% else %}<i></i><i></i><i><b></b><b></b><b></b></i>{% endif %}
+        </div>
+        <h3>{{ item.title }}</h3>
+        <p>{{ item.text }}</p>
+      </li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>

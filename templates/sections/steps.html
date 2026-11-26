@@ -1,0 +1,26 @@
+{% from "partials/macros.html" import eyebrow %}
+<section class="section process">
+  <div class="wrap split">
+    <div class="split-head split-sticky">
+      <div data-reveal>
+        {{ eyebrow(s.meta.get('eyebrow')) }}
+        <h2 class="title">{{ s.meta.heading|words }}</h2>
+        {% if s.meta.get('intro') %}<p class="lead">{{ s.meta.intro }}</p>{% endif %}
+      </div>
+      <p class="counter" aria-hidden="true"><span class="counter-win"><span class="counter-reel" data-counter>{% for step in data.steps %}<b>{{ '%02d'|format(loop.index) }}</b>{% endfor %}</span></span><i>/ {{ '%02d'|format(data.steps|length) }}</i></p>
+    </div>
+    <ol class="deck" data-deck>
+      {% for step in data.steps %}
+      {% set current = loop.index %}
+      <li class="card" style="--i:{{ loop.index0 }}">
+        <div class="card-in">
+          <p class="card-no" aria-hidden="true">{{ '%02d'|format(current) }}</p>
+          <div class="bytes" aria-hidden="true">{% for n in range(data.steps|length) %}<i{% if n < current %} class="on"{% endif %}></i>{% endfor %}</div>
+          <h3>{{ step.title }}</h3>
+          <p>{{ step.text }}</p>
+        </div>
+      </li>
+      {% endfor %}
+    </ol>
+  </div>
+</section>

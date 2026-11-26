@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block body_class %}is-contact{% endblock %}
+{% block content %}
+{% for s in sections if s.type == 'hero' %}
+{% include "sections/hero.html" %}
+{% endfor %}
+<div class="section section-tight">
+  <div class="wrap contact-grid">
+    {% for s in sections if s.type == 'contact_form' %}
+    {% include "sections/contact_form.html" %}
+    {% endfor %}
+    {% for s in sections if s.type == 'contact_details' %}
+    {% include "sections/contact_details.html" %}
+    {% endfor %}
+  </div>
+</div>
+{% for s in sections if s.type not in ['hero', 'contact_form', 'contact_details'] %}
+{% set is_h1 = false %}
+{% include "sections/" ~ s.type ~ ".html" %}
+{% endfor %}
+{% endblock %}

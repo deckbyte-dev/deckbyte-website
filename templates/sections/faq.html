@@ -1,0 +1,11 @@
+{% from "partials/macros.html" import eyebrow, faq_list, button %}
+<section class="section section-paper">
+  <div class="wrap split">
+    <div class="split-head split-sticky" data-reveal>
+      {{ eyebrow(s.meta.get('eyebrow')) }}
+      <h2 class="title">{{ s.meta.heading|words }}</h2>
+      {{ button('Ask on WhatsApp', site.whatsapp_url, 'solid', 'message-circle') }}
+    </div>
+    {{ faq_list(s.meta['items']) }}
+  </div>
+</section>

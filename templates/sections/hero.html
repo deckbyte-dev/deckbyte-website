@@ -1,0 +1,34 @@
+{% from "partials/macros.html" import eyebrow, button, mark %}
+{% if doc.slug == 'home' %}
+<section class="hero">
+  <div class="hero-grid" aria-hidden="true" data-field></div>
+  <div class="hero-stage" aria-hidden="true">
+    <div class="hero-fallback">{{ mark() }}</div>
+    <canvas data-hero></canvas>
+  </div>
+  <div class="wrap hero-inner">
+    {{ eyebrow(s.meta.get('eyebrow')) }}
+    <h1 class="display hero-title">{{ s.meta.heading|words }}</h1>
+    <div class="hero-foot">
+      <div class="lead">{{ s.html|safe }}</div>
+      <div class="actions">
+        {% if s.meta.get('primary_cta') %}{{ button(s.meta.primary_cta.label, s.meta.primary_cta.href) }}{% endif %}
+        {% if s.meta.get('secondary_cta') %}{{ button(s.meta.secondary_cta.label, s.meta.secondary_cta.href, 'ghost') }}{% endif %}
+      </div>
+    </div>
+  </div>
+</section>
+<div class="marquee" data-marquee>
+  <ul class="sr">{% for service in data.services %}<li>{{ service.meta.title }}</li>{% endfor %}</ul>
+  <div class="marquee-skew" aria-hidden="true">
+    <div class="marquee-track">
+      {% for copy in range(2) %}
+      <div>{% for service in data.services %}<span>{{ service.meta.title }}</span>{{ mark() }}{% endfor %}</div>
+      {% endfor %}
+    </div>
+  </div>
+</div>
+{% else %}
+{% set hero = {'heading': s.meta.heading, 'eyebrow': s.meta.get('eyebrow'), 'intro': s.html, 'primary': s.meta.get('primary_cta'), 'secondary': s.meta.get('secondary_cta')} %}
+{% include "partials/page_hero.html" %}
+{% endif %}

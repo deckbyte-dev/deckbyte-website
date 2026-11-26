@@ -1,0 +1,52 @@
+{% extends "base.html" %}
+{% from "partials/macros.html" import post_card, faq_list %}
+{% block content %}
+<div class="progress" aria-hidden="true"><i></i></div>
+<article>
+  <header class="phero phero-post">
+    <div class="phero-grid" aria-hidden="true" data-field></div>
+    <div class="wrap">
+      {% include "partials/breadcrumbs.html" %}
+      <p class="meta"><a href="/blog/category/{{ doc.meta.category|slugify }}/">{{ doc.meta.category }}</a><span>{{ card.minutes }} min read</span></p>
+      <h1 class="display display-xs">{{ doc.meta.title|words }}</h1>
+      <p class="byline">By {{ doc.meta.author }}, <time datetime="{{ doc.meta.date }}">{{ doc.meta.date|nice_date }}</time>{% if doc.meta.updated != doc.meta.date %}. Updated <time datetime="{{ doc.meta.updated }}">{{ doc.meta.updated|nice_date }}</time>{% endif %}</p>
+    </div>
+  </header>
+  <figure class="wrap post-cover">
+    <img src="{{ doc.meta.thumbnail }}"{% if card.srcset %} srcset="{{ card.srcset }}" sizes="(min-width: 1200px) 1120px, 94vw"{% endif %} width="1200" height="630" alt="{{ doc.meta.thumbnail_alt }}" fetchpriority="high">
+  </figure>
+  <div class="section section-tight">
+    <div class="wrap split">
+      {% if toc %}
+      <aside class="split-head split-sticky toc" aria-label="Contents">
+        <p class="eyebrow"><span class="byte" aria-hidden="true"></span>On this page</p>
+        <ol data-toc>{% for item in toc %}<li><a href="#{{ item.id }}">{{ item.name|safe }}</a></li>{% endfor %}</ol>
+      </aside>
+      {% else %}<div></div>{% endif %}
+      <div>
+        <div class="prose prose-post">{{ html|safe }}</div>
+        <ul class="chips chips-links" aria-label="Tags">{% for tag in doc.meta.tags %}<li><a href="/blog/tag/{{ tag|slugify }}/">{{ tag }}</a></li>{% endfor %}</ul>
+        {% for service in services %}
+        <a class="next" href="{{ service.url }}" data-reveal><span>Related service</span><strong>{{ service.meta.title }}</strong>{{ icon('arrow-right') }}</a>
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+</article>
+{% if doc.meta.get('faq') %}
+<section class="section section-paper"><div class="wrap split"><div class="split-head"><h2 class="title">Common questions</h2></div>{{ faq_list(doc.meta.faq) }}</div></section>
+{% endif %}
+{% if related %}
+<section class="section section-line">
+  <div class="wrap">
+    <h2 class="title title-s" data-reveal>Related posts</h2>
+    <div class="posts posts-related">
+      {% for item in related %}
+      {{ post_card(item, 'h3') }}
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% endif %}
+{% include "partials/closing.html" %}
+{% endblock %}

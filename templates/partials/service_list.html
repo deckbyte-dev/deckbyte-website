@@ -1,0 +1,20 @@
+<ul class="svc-list" data-preview>
+  {% for service in data.services %}
+  <li class="svc" data-reveal style="--i:{{ loop.index0 % 4 }}">
+    <a href="{{ service.url }}" data-index="{{ loop.index0 }}">
+      <span class="svc-no" aria-hidden="true">{{ '%02d'|format(loop.index) }}</span>
+      <span class="svc-ico">{{ icon(service.meta.icon) }}</span>
+      <h3 class="svc-title">{{ service.meta.title }}</h3>
+      <span class="svc-short">{{ service.meta.short }}</span>
+      <span class="svc-go">{{ icon('arrow-up-right') }}</span>
+    </a>
+  </li>
+  {% endfor %}
+</ul>
+<div class="svc-preview" aria-hidden="true">
+  <div class="svc-preview-reel">
+    {% for service in data.services %}
+    <div class="tile tile-{{ loop.index0 % 4 }}">{{ icon(service.meta.icon) }}</div>
+    {% endfor %}
+  </div>
+</div>

@@ -1,0 +1,13 @@
+<ul class="work-grid">
+  {% for item in work_items %}
+  {% set size = image_size(item.meta.thumbnail) or (1200, 750) %}
+  <li data-reveal style="--i:{{ loop.index0 }}">
+    <a href="{{ item.url }}" data-cursor="View">
+      <span class="work-media"><img src="{{ item.meta.thumbnail }}" width="{{ size[0] }}" height="{{ size[1] }}" alt="{{ item.meta.get('thumbnail_alt', '') }}" loading="lazy" decoding="async"></span>
+      <span class="meta"><span>{{ item.meta.client }}</span><span>{{ item.meta.sector }}</span></span>
+      <h3>{{ item.meta.title }}</h3>
+      <p>{{ item.meta.summary }}</p>
+    </a>
+  </li>
+  {% endfor %}
+</ul>

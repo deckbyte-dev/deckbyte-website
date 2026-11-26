@@ -1,0 +1,4 @@
+{% for s in sections %}
+{% set is_h1 = loop.first and not has_hero %}
+{% include "sections/" ~ s.type ~ ".html" %}
+{% endfor %}

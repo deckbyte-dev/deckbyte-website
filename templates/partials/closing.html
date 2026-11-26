@@ -1,0 +1,6 @@
+{% if cta %}
+{% set cta_meta = cta.meta %}
+{% set cta_html = cta.body|md %}
+{% set cta_heading = closing_heading|default(none) %}
+{% include "partials/cta_band.html" %}
+{% endif %}

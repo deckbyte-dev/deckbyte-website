@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block content %}
+{% set hero = {'heading': doc.meta.heading, 'intro': doc.meta.intro|md} %}
+{% include "partials/page_hero.html" %}
+<div class="section section-tight">
+  <div class="wrap">
+    <h2 class="sr">Case studies</h2>
+    {% set work_items = data.work %}
+    {% include "partials/work_cards.html" %}
+  </div>
+</div>
+{% include "partials/closing.html" %}
+{% endblock %}

@@ -2,7 +2,15 @@
 
 Source for the Deckbyte marketing website (deckbyte.in). Deckbyte is a web development and design company in Kodungallur, Thrissur, Kerala.
 
-This repository starts with the **content, structure and build brief already in place**. The static site generator, templates and CSS are the next job, and `CLAUDE.md` plus the files in `docs/` explain exactly what to build.
+The content, the static site generator, the templates and the design are in this repository. `CLAUDE.md` plus the files in `docs/` explain the rules the build follows.
+
+## Run it on Windows
+
+```powershell
+.\dev.ps1
+```
+
+Then open http://localhost:3000. The generator, templates, styles and design are in place, see `docs/DESIGN.md`.
 
 ## How to use this with Claude Code
 

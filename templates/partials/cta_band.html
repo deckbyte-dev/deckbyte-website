@@ -1,0 +1,16 @@
+{% from "partials/macros.html" import button, mark %}
+<section class="cta" aria-labelledby="cta-title">
+  <div class="cta-panel" data-grow>
+    <div class="cta-mark" aria-hidden="true" data-speed="0.16">{{ mark() }}</div>
+    <div class="wrap">
+      <h2 id="cta-title" class="display display-s" data-reveal>{{ (cta_heading or cta_meta.heading)|words }}</h2>
+      <div class="cta-foot" data-reveal>
+        <div class="lead">{{ cta_html }}</div>
+        <div class="actions">
+          {% if cta_meta.get('primary_cta') %}{{ button(cta_meta.primary_cta.label, cta_meta.primary_cta.href, 'light') }}{% endif %}
+          {% if cta_meta.get('secondary_cta') %}{{ button(cta_meta.secondary_cta.label, cta_meta.secondary_cta.href, 'outline') }}{% endif %}
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

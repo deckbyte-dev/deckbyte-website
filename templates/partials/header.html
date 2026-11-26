@@ -1,0 +1,32 @@
+{% from "partials/macros.html" import wordmark, button %}
+<header class="header" data-header>
+  <a class="brand" href="/">{{ wordmark('brand-logo', site.name ~ ' home') }}</a>
+  <nav class="nav" id="nav" aria-label="Main">
+    <ul class="nav-list">
+      {% for item in nav.header %}
+      <li class="nav-item{% if item.children %} has-sub{% endif %}" style="--i:{{ loop.index0 }}">
+        <a class="nav-link" href="{{ item.href }}"{% if page.url == item.href %} aria-current="page"{% elif item.href != '/' and page.url.startswith(item.href) %} aria-current="true"{% endif %}><span data-text="{{ item.label }}">{{ item.label }}</span></a>
+        {% if item.children %}
+        <button class="sub-toggle" type="button" aria-expanded="false" aria-controls="sub-{{ loop.index }}"><span class="sr">Show {{ item.label|lower }}</span>{{ icon('chevron-down') }}</button>
+        <div class="sub" id="sub-{{ loop.index }}">
+          <ul>
+          {% for child in item.children %}
+            <li style="--i:{{ loop.index0 }}"><a href="{{ child.href }}"{% if page.url == child.href %} aria-current="page"{% endif %}><span class="sub-ico">{{ icon(child.icon) }}</span><span><strong>{{ child.label }}</strong><small>{{ child.short }}</small></span></a></li>
+          {% endfor %}
+          </ul>
+        </div>
+        {% endif %}
+      </li>
+      {% endfor %}
+    </ul>
+    <div class="nav-extra">
+      <a href="tel:{{ site.phone_e164 }}">{{ site.phone_display }}</a>
+      <a href="mailto:{{ site.email }}">{{ site.email }}</a>
+      <a href="{{ site.whatsapp_url }}" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+  </nav>
+  <div class="header-end">
+    {{ button(nav.cta.label, nav.cta.href) }}
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav"><span class="menu-bytes" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="menu-word">Menu</span></button>
+  </div>
+</header>

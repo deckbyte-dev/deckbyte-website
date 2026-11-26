@@ -16,6 +16,8 @@ Made from the owner's logo file (`Logo_Final.pdf`), see `docs/BRAND.md`.
 
 ### Blog thumbnails (1200 x 630, WebP)
 
+Brand style illustrations that match each alt text are in place (`python scripts/make_thumbnails.py`). Replace any of them with a real photo using the same file name, and delete or remake the `-640.webp` copy beside it.
+
 * `static/blog-thumbnails/website-cost-kerala.webp`
 * `static/blog-thumbnails/shopify-woocommerce-or-custom-store.webp`
 * `static/blog-thumbnails/hotel-homestay-booking-website.webp`

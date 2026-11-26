@@ -1,0 +1,5 @@
+{% extends "base.html" %}
+{% block content %}
+{% set hero = {'heading': form.success_heading, 'intro': form.success_message|md, 'primary': {'label': 'Message on WhatsApp', 'href': site.whatsapp_url}, 'secondary': {'label': 'Back to home', 'href': '/'}} %}
+{% include "partials/page_hero.html" %}
+{% endblock %}

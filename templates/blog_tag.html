@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% from "partials/macros.html" import post_card %}
+{% block content %}
+{% set hero = {'heading': heading} %}
+{% include "partials/page_hero.html" %}
+<div class="section section-tight">
+  <div class="wrap">
+    <div class="posts">
+      {% for card in cards %}
+      {{ post_card(card, 'h2', false, loop.first) }}
+      {% endfor %}
+    </div>
+    <p><a class="u-link" href="/blog/">All posts</a></p>
+  </div>
+</div>
+{% include "partials/closing.html" %}
+{% endblock %}

@@ -1,0 +1,44 @@
+{% macro ext(href) %}{% if href.startswith('http') %} target="_blank" rel="noopener"{% endif %}{% endmacro %}
+
+{% macro button(label, href, variant='solid', iconname='arrow-up-right') %}
+<a class="btn btn-{{ variant }}" href="{{ href }}"{{ ext(href) }} data-magnet>
+  <span class="btn-label" data-text="{{ label }}"><span>{{ label }}</span></span>
+  <span class="btn-ico">{{ icon(iconname) }}{{ icon(iconname) }}</span>
+</a>
+{% endmacro %}
+
+{% macro eyebrow(text) %}
+{% if text %}<p class="eyebrow"><span class="byte" aria-hidden="true"></span>{{ text }}</p>{% endif %}
+{% endmacro %}
+
+{% macro mark(css='') %}
+<svg class="mark {{ css }}" viewBox="0 0 238.61 238.6" aria-hidden="true" focusable="false">{% for d in logo.mark %}<path d="{{ d }}"/>{% endfor %}</svg>
+{% endmacro %}
+
+{% macro wordmark(css='', title='Deckbyte') %}
+<svg class="{{ css }}" viewBox="0 0 1493.47 238.6" role="img" aria-label="{{ title }}"><g class="lm">{% for d in logo.mark %}<path d="{{ d }}"/>{% endfor %}</g><g class="lg">{% for d in logo.letters %}<path style="--i:{{ loop.index0 }}" d="{{ d }}"/>{% endfor %}</g></svg>
+{% endmacro %}
+
+{% macro post_card(card, level='h2', feature=false, eager=false) %}
+<article class="post{% if feature %} post-feature{% endif %}" data-reveal>
+  <a class="post-media" href="{{ card.doc.url }}" tabindex="-1" data-cursor="Read">
+    <img src="{{ card.doc.meta.thumbnail }}"{% if card.srcset %} srcset="{{ card.srcset }}" sizes="{% if feature %}(min-width: 900px) 62vw, 94vw{% else %}(min-width: 900px) 31vw, 94vw{% endif %}"{% endif %} width="1200" height="630" alt="{{ card.doc.meta.thumbnail_alt }}"{% if not eager %} loading="lazy"{% endif %} decoding="async">
+  </a>
+  <div class="post-body">
+    <p class="meta"><span>{{ card.doc.meta.category }}</span><time datetime="{{ card.doc.meta.date }}">{{ card.doc.meta.date|nice_date }}</time><span>{{ card.minutes }} min read</span></p>
+    <{{ level }} class="post-title"><a href="{{ card.doc.url }}">{{ card.doc.meta.title }}</a></{{ level }}>
+    <p>{{ card.doc.meta.description }}</p>
+  </div>
+</article>
+{% endmacro %}
+
+{% macro faq_list(items) %}
+<div class="faq-list">
+{% for item in items %}
+  <details class="faq" name="faq" data-reveal style="--i:{{ loop.index0 }}">
+    <summary><h3>{{ item.q }}</h3><span class="faq-sign" aria-hidden="true"></span></summary>
+    <div class="faq-answer">{{ item.a|md }}</div>
+  </details>
+{% endfor %}
+</div>
+{% endmacro %}

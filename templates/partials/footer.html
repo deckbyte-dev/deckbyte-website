@@ -1,0 +1,38 @@
+{% from "partials/macros.html" import wordmark %}
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-lead" data-reveal>
+        <p class="footer-blurb">{{ nav.blurb }}</p>
+        <a class="footer-mail u-link" href="mailto:{{ site.email }}">{{ site.email }}</a>
+        <a class="footer-phone u-link" href="tel:{{ site.phone_e164 }}">{{ site.phone_display }}</a>
+      </div>
+      <div class="footer-cols">
+        {% for column in nav.footer %}
+        <nav class="footer-col" aria-label="{{ column.heading }}" data-reveal style="--i:{{ loop.index }}">
+          <h2>{{ column.heading }}</h2>
+          <ul>
+            {% for link in column['items'] %}
+            <li><a class="u-link" href="{{ link.href }}">{{ link.label }}</a></li>
+            {% endfor %}
+          </ul>
+        </nav>
+        {% endfor %}
+      </div>
+    </div>
+    <div class="footer-meta">
+      <ul class="social">
+        {% for key in ['instagram', 'x', 'github', 'youtube', 'dribbble'] %}
+        {% if site.social.get(key) %}
+        <li><a href="{{ site.social[key] }}" target="_blank" rel="noopener me" aria-label="{{ site.name }} on {{ key|title }}">{{ icon(key) }}</a></li>
+        {% endif %}
+        {% endfor %}
+        <li><a href="{{ site.whatsapp_url }}" target="_blank" rel="noopener" aria-label="{{ site.name }} on WhatsApp">{{ icon('whatsapp') }}</a></li>
+      </ul>
+      <p class="footer-clock" hidden><span class="pulse" aria-hidden="true"></span>{{ site.address.locality }} <time data-clock></time> IST</p>
+      <a class="to-top u-link" href="#main">Back to top</a>
+    </div>
+    <div class="footer-giant" data-reveal aria-hidden="true">{{ wordmark('giant', site.name) }}</div>
+    <p class="copyright">{{ nav.copyright }}</p>
+  </div>
+</footer>

@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% from "partials/macros.html" import mark %}
+{% block content %}
+<section class="lost">
+  <div class="wrap">
+    <p class="lost-code" aria-hidden="true"><span>4</span>{{ mark() }}<span>4</span></p>
+    <h1 class="display display-s">{{ doc.meta.heading|words }}</h1>
+    <div class="lost-links">{{ html|safe }}</div>
+  </div>
+</section>
+{% endblock %}

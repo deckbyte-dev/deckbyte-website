@@ -1,0 +1,20 @@
+{% from "partials/macros.html" import eyebrow, button %}
+<div class="phero">
+  <div class="phero-grid" aria-hidden="true" data-field></div>
+  <div class="wrap">
+    {% include "partials/breadcrumbs.html" %}
+    {{ eyebrow(hero.get('eyebrow')) }}
+    <h1 class="display{% if hero.heading|length > 18 %} display-s{% endif %}">{{ hero.heading|words }}</h1>
+    {% if hero.get('intro') or hero.get('primary') %}
+    <div class="phero-foot">
+      {% if hero.get('intro') %}<div class="lead">{{ hero.intro|safe }}</div>{% endif %}
+      {% if hero.get('primary') or hero.get('secondary') %}
+      <div class="actions">
+        {% if hero.get('primary') %}{{ button(hero.primary.label, hero.primary.href) }}{% endif %}
+        {% if hero.get('secondary') %}{{ button(hero.secondary.label, hero.secondary.href, 'ghost') }}{% endif %}
+      </div>
+      {% endif %}
+    </div>
+    {% endif %}
+  </div>
+</div>

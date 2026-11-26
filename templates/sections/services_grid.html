@@ -1,0 +1,11 @@
+{% from "partials/macros.html" import eyebrow %}
+<section class="section section-paper services">
+  <div class="wrap">
+    <div class="head" data-reveal>
+      {{ eyebrow(s.meta.get('eyebrow')) }}
+      <h2 class="title">{{ s.meta.heading|words }}</h2>
+      {% if s.meta.get('intro') %}<p class="lead">{{ s.meta.intro }}</p>{% endif %}
+    </div>
+    {% include "partials/service_list.html" %}
+  </div>
+</section>

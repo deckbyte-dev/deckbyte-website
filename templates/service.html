@@ -1,0 +1,74 @@
+{% extends "base.html" %}
+{% from "partials/macros.html" import button, faq_list %}
+{% block content %}
+<div class="phero phero-service">
+  <div class="phero-grid" aria-hidden="true" data-field></div>
+  <div class="phero-tile" aria-hidden="true" data-speed="0.12"><div class="tile tile-0" data-tilt>{{ icon(doc.meta.icon) }}</div></div>
+  <div class="wrap">
+    {% include "partials/breadcrumbs.html" %}
+    <h1 class="display display-s">{{ doc.meta.title|words }}</h1>
+    <div class="phero-foot">
+      <div class="lead"><p>{{ doc.meta.short }}</p></div>
+      <div class="actions">
+        {{ button(nav.cta.label, nav.cta.href) }}
+        {{ button('WhatsApp', site.whatsapp_url, 'ghost', 'message-circle') }}
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="section section-line">
+  <div class="wrap split">
+    <aside class="split-head split-sticky toc" aria-label="On this page">
+      <p class="eyebrow"><span class="byte" aria-hidden="true"></span>On this page</p>
+      <ol data-toc>{% for item in toc if item.level == 2 %}<li><a href="#{{ item.id }}">{{ item.name|safe }}</a></li>{% endfor %}</ol>
+    </aside>
+    <article class="prose prose-sections">{{ html|safe }}</article>
+  </div>
+</div>
+
+<section class="section section-paper">
+  <div class="wrap split">
+    {% if doc.meta.get('audience') %}
+    <div class="split-head" data-reveal>
+      <h2 class="title title-s">Who this suits</h2>
+      <ul class="chips">{% for item in doc.meta.audience %}<li style="--i:{{ loop.index0 }}">{{ item }}</li>{% endfor %}</ul>
+    </div>
+    {% else %}<div></div>{% endif %}
+    <div>
+      <h2 class="title title-s" data-reveal>What is included</h2>
+      <ul class="includes">
+        {% for item in doc.meta.includes %}
+        <li data-reveal style="--i:{{ loop.index0 % 2 }}"><span>{{ icon('check') }}</span>{{ item }}</li>
+        {% endfor %}
+      </ul>
+    </div>
+  </div>
+</section>
+
+{% if doc.meta.get('faq') %}
+<section class="section">
+  <div class="wrap split">
+    <div class="split-head split-sticky" data-reveal><h2 class="title">{{ 'Common questions'|words }}</h2></div>
+    {{ faq_list(doc.meta.faq) }}
+  </div>
+</section>
+{% endif %}
+
+<section class="section section-line">
+  <div class="wrap">
+    <div class="head head-row" data-reveal>
+      <h2 class="title title-s">Related services</h2>
+      <a class="u-link" href="/services/">All services</a>
+    </div>
+    <ul class="rel">
+      {% for item in related %}
+      <li data-reveal style="--i:{{ loop.index0 }}"><a href="{{ item.url }}" data-spot><span class="svc-ico">{{ icon(item.meta.icon) }}</span><h3>{{ item.meta.title }}</h3><p>{{ item.meta.short }}</p><span class="svc-go">{{ icon('arrow-up-right') }}</span></a></li>
+      {% endfor %}
+    </ul>
+    <a class="next" href="{{ next_service.url }}" data-reveal><span>Next service</span><strong>{{ next_service.meta.title }}</strong>{{ icon('arrow-right') }}</a>
+  </div>
+</section>
+{% set closing_heading = doc.meta.get('cta_heading') %}
+{% include "partials/closing.html" %}
+{% endblock %}

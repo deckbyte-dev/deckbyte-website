@@ -1,0 +1,49 @@
+{% set f = s.meta %}
+{% set provider = site.form %}
+{% set action = provider.endpoint or ('https://api.web3forms.com/submit' if provider.access_key else '') %}
+<div class="form-block">
+  <h2 class="title title-s">{{ f.heading }}</h2>
+  <form class="form" action="{{ action or ('mailto:' ~ site.email) }}" method="post"{% if not action %} enctype="text/plain"{% endif %} data-form data-live="{{ 'yes' if action else 'no' }}" data-wa="{{ site.whatsapp_base }}" data-greeting="{{ site.whatsapp_message }}">
+    {% if action and provider.provider == 'web3forms' %}
+    <input type="hidden" name="access_key" value="{{ provider.access_key }}">
+    <input type="hidden" name="subject" value="New enquiry from {{ site.name }} website">
+    <input type="hidden" name="redirect" value="{{ site.url }}/contact/thanks/">
+    {% elif action %}
+    <input type="hidden" name="_next" value="{{ site.url }}/contact/thanks/">
+    {% endif %}
+    <p class="hp" aria-hidden="true"><label>Leave this unchecked <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off"></label></p>
+    {% for field in f.fields %}
+    <div class="field field-{{ field.type }}">
+      <label for="f-{{ field.name }}">{{ field.label }}{% if field.required %}<span class="req" aria-hidden="true"> *</span>{% endif %}</label>
+      {% set describe = ' aria-describedby="h-' ~ field.name ~ '"' if field.get('help') else '' %}
+      {% if field.type == 'select' %}
+      <select id="f-{{ field.name }}" name="{{ field.name }}"{% if field.required %} required{% endif %}{{ describe|safe }}>
+        <option value="">Choose one</option>
+        {% for option in f.service_options %}
+        <option>{{ option }}</option>
+        {% endfor %}
+      </select>
+      {% elif field.type == 'textarea' %}
+      <textarea id="f-{{ field.name }}" name="{{ field.name }}" rows="{{ field.get('rows', 6) }}"{% if field.required %} required{% endif %}{{ describe|safe }}></textarea>
+      {% else %}
+      <input id="f-{{ field.name }}" name="{{ field.name }}" type="{{ field.type }}"{% if field.get('autocomplete') %} autocomplete="{{ field.autocomplete }}"{% endif %}{% if field.required %} required{% endif %}{{ describe|safe }}>
+      {% endif %}
+      {% if field.get('help') %}<p class="help" id="h-{{ field.name }}">{{ field.help }}</p>{% endif %}
+      <p class="error" id="e-{{ field.name }}" aria-live="polite"></p>
+    </div>
+    {% endfor %}
+    <div class="field field-consent">
+      <label><input type="checkbox" name="consent" required><span>{{ f.consent_label }}</span></label>
+      <a class="u-link" href="{{ f.consent_link }}">Read the privacy policy</a>
+      <p class="error" id="e-consent" aria-live="polite"></p>
+    </div>
+    {% if provider.turnstile_site_key %}
+    <div class="cf-turnstile" data-sitekey="{{ provider.turnstile_site_key }}" data-theme="dark"></div>
+    <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+    {% endif %}
+    <button class="btn btn-solid" type="submit" data-magnet><span class="btn-label" data-text="{{ f.submit_label }}"><span>{{ f.submit_label }}</span></span><span class="btn-ico">{{ icon('send') }}{{ icon('send') }}</span></button>
+    {% if not action %}<p class="help">Sending opens WhatsApp with your message filled in, ready for you to send.</p>{% endif %}
+    <div class="notice notice-ok" role="status" hidden><strong>{{ f.success_heading }}</strong><p>{{ f.success_message }}</p></div>
+    <div class="notice notice-bad" role="alert" hidden><p>{{ f.error_message }}</p></div>
+  </form>
+</div>

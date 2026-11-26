@@ -1,0 +1,13 @@
+<aside class="details" data-reveal>
+  <h2 class="title title-s">{{ s.meta.heading }}</h2>
+  <ul class="detail-links">
+    <li><a href="tel:{{ site.phone_e164 }}">{{ icon('phone') }}<span>Call</span>{{ icon('arrow-up-right', 'go') }}</a></li>
+    <li><a href="{{ site.whatsapp_url }}" target="_blank" rel="noopener">{{ icon('whatsapp') }}<span>WhatsApp</span>{{ icon('arrow-up-right', 'go') }}</a></li>
+    <li><a href="mailto:{{ site.email }}">{{ icon('mail') }}<span>Email</span>{{ icon('arrow-up-right', 'go') }}</a></li>
+    {% if site.address.map_url %}
+    <li><a href="{{ site.address.map_url }}" target="_blank" rel="noopener">{{ icon('map-pin') }}<span>Map</span>{{ icon('arrow-up-right', 'go') }}</a></li>
+    {% endif %}
+  </ul>
+  <div class="prose">{{ s.html|safe }}</div>
+  {% if site.hours %}<p class="hours">{{ icon('clock') }} {{ site.hours }}</p>{% endif %}
+</aside>

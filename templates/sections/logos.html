@@ -1,0 +1,11 @@
+<section class="section">
+  <div class="wrap">
+    <h2 class="title" data-reveal>{{ s.meta.heading|words }}</h2>
+    <ul class="logo-row">
+      {% for client in data.clients %}
+      {% set size = image_size(client.get('logo', '')) %}
+      <li data-reveal style="--i:{{ loop.index0 }}">{% if size %}<img src="{{ client.logo }}" width="{{ size[0] }}" height="{{ size[1] }}" alt="{{ client.name }}" loading="lazy">{% else %}<span>{{ client.name }}</span>{% endif %}</li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>

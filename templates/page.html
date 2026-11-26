@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block content %}
+{% if not sections %}
+{% set hero = {'heading': doc.meta.get('h1') or doc.meta.get('heading') or doc.slug|title} %}
+{% include "partials/page_hero.html" %}
+<section class="section"><div class="wrap prose">{{ html|safe }}</div></section>
+{% endif %}
+{% include "partials/sections.html" %}
+{% endblock %}

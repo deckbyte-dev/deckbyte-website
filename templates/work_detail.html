@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+{% block content %}
+{% set hero = {'heading': doc.meta.title, 'eyebrow': doc.meta.client ~ ', ' ~ doc.meta.sector, 'intro': doc.meta.summary|md} %}
+{% include "partials/page_hero.html" %}
+{% set size = image_size(doc.meta.thumbnail) or (1200, 750) %}
+<figure class="wrap post-cover"><img src="{{ doc.meta.thumbnail }}" width="{{ size[0] }}" height="{{ size[1] }}" alt="{{ doc.meta.get('thumbnail_alt', '') }}"></figure>
+<div class="section">
+  <div class="wrap split">
+    <aside class="split-head">
+      <h2 class="title title-s">Services</h2>
+      <ul class="chips chips-links">{% for item in related %}<li><a href="{{ item.url }}">{{ item.meta.title }}</a></li>{% endfor %}</ul>
+      {% if doc.meta.get('url') %}<p><a class="u-link" href="{{ doc.meta.url }}" target="_blank" rel="noopener">Visit the site</a></p>{% endif %}
+    </aside>
+    <div class="prose">
+      {{ html|safe }}
+      {% if doc.meta.get('results') %}<h2>Results</h2><ul>{% for line in doc.meta.results %}<li>{{ line }}</li>{% endfor %}</ul>{% endif %}
+      {% set quote = doc.meta.get('testimonial') %}
+      {% if quote and quote.get('approved') and quote.get('quote') %}<blockquote><p>{{ quote.quote }}</p><p>{{ quote.name }}, {{ quote.role }}</p></blockquote>{% endif %}
+      {% for shot in doc.meta.get('gallery') or [] %}
+      {% set src = shot.src if shot is mapping else shot %}
+      {% set dims = image_size(src) or (1200, 750) %}
+      <img src="{{ src }}" width="{{ dims[0] }}" height="{{ dims[1] }}" alt="{{ shot.alt if shot is mapping else '' }}" loading="lazy">
+      {% endfor %}
+    </div>
+  </div>
+</div>
+{% include "partials/closing.html" %}
+{% endblock %}

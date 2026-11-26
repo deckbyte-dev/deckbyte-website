@@ -1,0 +1,29 @@
+{% from "partials/macros.html" import eyebrow %}
+{% if is_h1 %}
+{% set hero = {'heading': s.meta.heading, 'eyebrow': s.meta.get('eyebrow')} %}
+{% include "partials/page_hero.html" %}
+<section class="section story">
+  <div class="wrap statement-body" data-lit>{{ s.html|lit }}</div>
+</section>
+{% elif '<ol' in s.html %}
+<section class="section section-line">
+  <div class="wrap split">
+    <div class="split-head" data-reveal>{{ eyebrow(s.meta.get('eyebrow')) }}<h2 class="title">{{ s.meta.heading|words }}</h2></div>
+    <div class="timeline" data-reveal>{{ s.html|safe }}</div>
+  </div>
+</section>
+{% elif s.key == 'where' %}
+<section class="section section-paper">
+  <div class="wrap split split-even">
+    <div class="split-head" data-reveal>{{ eyebrow(s.meta.get('eyebrow')) }}<h2 class="title">{{ s.meta.heading|words }}</h2><div class="lead">{{ s.html|safe }}</div></div>
+    {% include "partials/map.html" %}
+  </div>
+</section>
+{% else %}
+<section class="section statement">
+  <div class="wrap">
+    <div data-reveal>{{ eyebrow(s.meta.get('eyebrow')) }}<h2 class="title title-xl">{{ s.meta.heading|words }}</h2></div>
+    <div class="statement-body" data-lit>{{ s.html|lit }}</div>
+  </div>
+</section>
+{% endif %}

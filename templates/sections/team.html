@@ -1,0 +1,37 @@
+{% from "partials/macros.html" import eyebrow, mark %}
+<section class="section">
+  <div class="wrap">
+    <div class="head" data-reveal>
+      {{ eyebrow(s.meta.get('eyebrow')) }}
+      <h2 class="title">{{ s.meta.heading|words }}</h2>
+      {% if s.meta.get('intro') %}<p class="lead">{{ s.meta.intro }}</p>{% endif %}
+    </div>
+    <ul class="people">
+      {% for person in data.team %}
+      {% set photo = person.get('photo') %}
+      {% set size = image_size(photo) if photo else none %}
+      <li class="person" data-reveal>
+        <div class="portrait" data-spot>
+          {% if size %}
+          <img src="{{ photo }}" width="{{ size[0] }}" height="{{ size[1] }}" alt="{{ person.name }}" loading="lazy" decoding="async">
+          {% else %}
+          <span class="initials" aria-hidden="true">{% for part in person.name.split() %}{{ part[0] }}{% endfor %}</span>{{ mark('portrait-mark') }}
+          {% endif %}
+        </div>
+        <div class="person-body">
+          <h3>{{ person.name }}</h3>
+          <p class="role">{{ person.role }}</p>
+          {% if person.get('bio') %}<p>{{ person.bio }}</p>{% endif %}
+          {% if person.get('links') %}
+          <ul class="person-links">
+            {% for label, href in person.links.items() %}
+            <li><a class="u-link" href="{{ href }}" target="_blank" rel="noopener">{{ 'GitHub' if label == 'github' else label|title }}{{ icon('arrow-up-right') }}</a></li>
+            {% endfor %}
+          </ul>
+          {% endif %}
+        </div>
+      </li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>
