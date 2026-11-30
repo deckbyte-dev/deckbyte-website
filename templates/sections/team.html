@@ -11,7 +11,7 @@
       {% set photo = person.get('photo') %}
       {% set size = image_size(photo) if photo else none %}
       <li class="person" data-reveal>
-        <div class="portrait" data-spot>
+        <div class="portrait">
           {% if size %}
           <img src="{{ photo }}" width="{{ size[0] }}" height="{{ size[1] }}" alt="{{ person.name }}" loading="lazy" decoding="async">
           {% else %}
@@ -21,7 +21,7 @@
         <div class="person-body">
           <h3>{{ person.name }}</h3>
           <p class="role">{{ person.role }}</p>
-          {% if person.get('bio') %}<p>{{ person.bio }}</p>{% endif %}
+          {% if person.get('bio') %}<p>{{ person.bio|md_inline }}</p>{% endif %}
           {% if person.get('links') %}
           <ul class="person-links">
             {% for label, href in person.links.items() %}

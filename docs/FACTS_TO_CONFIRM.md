@@ -5,7 +5,7 @@ The copy was written from the old deckbyte.in page and from what the owner has s
 ## Company details
 
 - [x] **Company name.** The site uses "Deckbyte Technologies" (`legal_name` in `site.toml`), as the owner confirmed. Invoices have used "Deckbyte Digital Solutions". Keep the two consistent when the business registration is done.
-- [ ] **Founders and roles.** `data/team.yaml` has one confirmed person (Mohammed Noufal, technology and design). Add names, roles, short bios and photos for the other two founders, then set `show: true`.
+- [ ] **Founders and roles.** `data/team.yaml` shows Muhammed Uvais (Managing Director) and Mohammed Noufal (Director, Product & Technology). Uvais is described as a mentalist, as the owner shared; confirm the bio wording. Still open: the name, role, bio and photo of any third founder before setting `show: true`.
 - [ ] **Founding year.** Leave `founded_year` empty until confirmed.
 - [ ] **Public address.** Is there a street address that can be shown publicly, or does the team work remotely? Set `show_full_address` and `street` in `site.toml`. For a Google Business Profile, an address is required, but it can be hidden for service area businesses.
 - [ ] **Working hours.** Fill `contact.hours`.

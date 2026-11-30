@@ -1,21 +1,23 @@
 # People shown on the about page. Entries with show: false are skipped.
 team:
+  - slug: uvais
+    name: Muhammed Uvais
+    role: Managing Director
+    bio: Uvais is the Managing Director of Deckbyte and also a mentalist, a performer whose craft rests on close observation, sharp attention and a good understanding of how people think and decide.
+    photo: /static/images/team/uvais.webp
+    links:
+      instagram: https://www.instagram.com/uvais.pm.official
+    show: true
   - slug: noufal
     name: Mohammed Noufal
-    role: Co-founder, technology and design
-    bio: Noufal designs and builds websites and web applications. He began as a graphic designer, has six years of design work behind him, and now writes the code as well, mostly in Python and JavaScript.
+    role: Director, Product & Technology
+    bio: Noufal is the creator of [Cashevide](https://cashevide.com/) and a software engineer who builds backends with Python and Django. Six years in creative work shape how he writes code, and he is at home on Linux servers.
     photo: /static/images/team/noufal.webp
     links:
       github: https://github.com/noufalkdlr
       website: https://noufal.me
+      instagram: https://www.instagram.com/noufalkdlr
     show: true
-  - slug: cofounder-two
-    name: Uvais
-    role: Co-founder
-    bio: ""            # CONFIRM full name, role and a short bio
-    photo: ""
-    links: {}
-    show: false
   - slug: cofounder-three
     name: ""           # CONFIRM
     role: Co-founder

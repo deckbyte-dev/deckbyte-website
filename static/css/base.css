@@ -114,8 +114,8 @@ main:focus { outline: none; }
 .prose h3 { color: var(--fg); font-size: 1.3rem; margin-top: 1.8em; }
 .prose > h2:first-child { margin-top: 0; }
 .prose strong { color: var(--fg); font-weight: 600; }
-.prose a { color: var(--fg); text-decoration-line: underline; text-decoration-color: var(--crimson); text-decoration-thickness: 2px; transition: background-color 0.25s, color 0.25s; }
-.prose a:hover { background: var(--crimson); color: var(--white); }
+.prose a, .person-body p a { color: var(--fg); text-decoration-line: underline; text-decoration-color: var(--crimson); text-decoration-thickness: 2px; transition: background-color 0.25s, color 0.25s; }
+.prose a:hover, .person-body p a:hover { background: var(--crimson); color: var(--white); }
 .prose ul, .prose ol { padding-left: 0; list-style: none; }
 .prose li { position: relative; padding-left: 2rem; }
 .prose li + li { margin-top: 0.6em; }
