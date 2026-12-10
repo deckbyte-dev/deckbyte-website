@@ -3,8 +3,8 @@ title: Branding and Logo Design
 short: Logos, colours and everyday design material that look the same everywhere.
 order: 4
 icon: pen-tool
-seo_title: Logo and Brand Design in Thrissur, Kerala | Deckbyte
-seo_description: Logo design and brand identity for businesses in Thrissur and Kerala, with colours, typography and print and social media material.
+seo_title: Logo and Brand Design | Deckbyte
+seo_description: Logo design and brand identity for businesses, with colours, typography and print and social media material.
 updated: 2026-11-26
 audience:
   - New businesses choosing a name and a look

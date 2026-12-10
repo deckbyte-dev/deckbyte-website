@@ -3,8 +3,8 @@ title: Mobile App Development
 short: Android and iOS apps for businesses, planned after we check that an app is really what you need.
 order: 6
 icon: smartphone
-seo_title: Mobile App Development in Kerala | Deckbyte
-seo_description: Android and iOS app development for businesses in Kerala. We check whether you need an app first, then plan, build and publish it.
+seo_title: Mobile App Development | Deckbyte
+seo_description: Android and iOS app development for businesses. We check whether you need an app first, then plan, build and publish it.
 updated: 2026-11-26
 audience:
   - Businesses with repeat customers

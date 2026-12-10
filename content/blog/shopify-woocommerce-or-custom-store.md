@@ -1,7 +1,7 @@
 ---
 title: "Shopify, WooCommerce or a Custom Store: Which One Suits Your Business?"
-seo_title: Shopify vs WooCommerce vs Custom Store in India
-seo_description: A plain comparison of Shopify, WooCommerce and a custom built online store for Indian small businesses, with a simple way to choose.
+seo_title: Shopify vs WooCommerce vs Custom Store
+seo_description: A plain comparison of Shopify, WooCommerce and a custom built online store for small businesses, with a simple way to choose.
 description: Three ways to build an online store, what each one costs you in money and effort, and how to pick.
 date: 2026-12-03
 updated: 2026-12-03
@@ -21,7 +21,7 @@ Shopify is a hosted platform. You pay a monthly subscription and Shopify looks a
 
 **Good for:** most small and medium stores, especially if you want to launch quickly, add products yourself and not worry about technical upkeep.
 
-**Watch out for:** monthly fees that grow as you add paid apps, transaction fees that depend on your plan and the payment gateway you use, and limits on how far the checkout can be changed. Check the current terms for merchants in India before you decide.
+**Watch out for:** monthly fees that grow as you add paid apps, transaction fees that depend on your plan and the payment gateway you use, and limits on how far the checkout can be changed. Check the current terms for merchants in your country before you decide.
 
 ## WooCommerce
 
@@ -39,14 +39,14 @@ A custom store is built for your business, usually on a web framework with its o
 
 **Watch out for:** a higher upfront cost, a longer build, and a dependence on whoever wrote it. You also pay for development every time you add a feature.
 
-## What matters in India
+## What to check for your market
 
 Whichever route you take, check these first:
 
-* **Payments.** Customers expect UPI. A gateway such as Razorpay handles UPI, cards and net banking. Ask about its fees and how quickly money reaches your bank account.
+* **Payments.** Customers expect to pay the way they already do, such as cards, wallets or UPI. A gateway such as Razorpay or Stripe handles the common methods. Ask about its fees and how quickly money reaches your bank account.
 * **Cash on delivery.** Many first time buyers want it. COD also brings failed deliveries and returns, so decide whether it suits your margins, and consider a limit on order value.
 * **Shipping.** Compare couriers and shipping aggregators, and make sure the platform can show rates by pin code.
-* **Tax.** If you are registered for GST, check that invoices carry the right details. Ask your accountant to look at the settings.
+* **Tax.** If you are registered for GST or VAT, check that invoices carry the right details. Ask your accountant to look at the settings.
 * **Phones.** Most orders will come from a phone. Open any demo store on yours before you choose.
 
 ## A simple way to decide

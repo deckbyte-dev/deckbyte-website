@@ -3,8 +3,8 @@ title: Custom Software Development
 short: Management systems, dashboards and internal tools built around the way your business works.
 order: 7
 icon: code
-seo_title: Custom Software Development in Kerala | Deckbyte
-seo_description: Custom business software for companies in Kerala, including management systems, dashboards, portals and integrations, built around how you work.
+seo_title: Custom Software Development | Deckbyte
+seo_description: Custom business software for companies, including management systems, dashboards, portals and integrations, built around how you work.
 updated: 2026-11-26
 audience:
   - Companies running on spreadsheets and WhatsApp groups

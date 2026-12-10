@@ -1,10 +1,10 @@
 ---
 title: E-commerce Development
-short: Online stores with UPI, cards and cash on delivery, plus shipping and order handling.
+short: Online stores with cards, wallets and local payment methods, plus shipping and order handling.
 order: 2
 icon: cart
-seo_title: E-commerce Website Development in Kerala | Deckbyte
-seo_description: Online stores for Indian businesses with UPI, card and COD payments, shipping setup and easy product management. Built by Deckbyte in Thrissur.
+seo_title: E-commerce Website Development | Deckbyte
+seo_description: Online stores with card, wallet, UPI and COD payments, shipping setup and easy product management, built by Deckbyte.
 updated: 2026-11-26
 audience:
   - Shops moving online
@@ -15,7 +15,7 @@ audience:
 includes:
   - Store setup on Shopify or a custom built store
   - Product pages that are clear and quick to load
-  - Payments through a gateway such as Razorpay, with UPI, cards, net banking and cash on delivery
+  - Payments through a gateway such as Razorpay or Stripe, with cards, wallets, UPI and cash on delivery
   - Shipping rates and courier connections
   - Tax and invoice settings agreed with your accountant
   - Order confirmation emails and messages
@@ -25,8 +25,8 @@ related: [web-development, digital-marketing, hosting-domains-email]
 faq:
   - q: Should I choose Shopify or a custom store?
     a: For most small stores, Shopify is the quicker and cheaper start. A custom store makes sense when you need something unusual, such as dealer pricing, subscriptions or a link to your own software. We will tell you which one fits. We wrote about this in [Shopify, WooCommerce or a custom store](/blog/shopify-woocommerce-or-custom-store/).
-  - q: Can customers pay by UPI?
-    a: Yes. Payment gateways such as Razorpay support UPI, cards, net banking and wallets. You need a business account with the gateway, and we help with the setup.
+  - q: Which payment methods can my store accept?
+    a: Payment gateways such as Razorpay and Stripe support cards and wallets, and in India also UPI and net banking. You need a business account with the gateway, and we help with the setup.
   - q: Do you handle shipping?
     a: We connect your store with shipping partners and set rates by weight or location. The contract with the courier stays between you and the courier.
   - q: I sell on Instagram today. Is a store worth it?
@@ -38,9 +38,9 @@ A store has to do several jobs at once. Customers need to find the product, trus
 
 We set up the whole chain, not only the front page.
 
-## Payments that Indian customers use
+## Payments your customers expect
 
-Most buyers in India expect UPI, and many still want cash on delivery for a first order. We connect a payment gateway such as Razorpay so you can take UPI, cards and net banking, and we set up COD where it makes sense for your product. Bigger orders and high value items sometimes work better with prepaid only, and we will talk you through the trade offs.
+Buyers expect to pay the way they already do, whether that is a card, a wallet, UPI or cash on delivery for a first order. We connect a payment gateway such as Razorpay or Stripe so you can take the methods your customers use, and we set up COD where it makes sense for your product. Bigger orders and high value items sometimes work better with prepaid only, and we will talk you through the trade offs.
 
 ## Shipping and orders
 
@@ -56,4 +56,4 @@ Each category and product page gets its own title, description and structured da
 
 ## Where to start
 
-Tell us what you sell and how many products you have. We will suggest a platform and give you a fixed quote. For a general view of costs, start with [how much a website costs in Kerala](/blog/website-cost-kerala/).
+Tell us what you sell and how many products you have. We will suggest a platform and give you a fixed quote. For a general view of costs, start with [how much a business website costs](/blog/website-cost-kerala/).

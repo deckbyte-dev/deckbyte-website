@@ -3,11 +3,11 @@ title: Website Development
 short: Fast, mobile friendly websites for businesses, clinics, schools and professionals.
 order: 1
 icon: globe
-seo_title: Website Development in Thrissur, Kerala | Deckbyte
-seo_description: Business websites built in Thrissur that load fast on phones, show up on Google and bring in enquiries. Fixed quote and support after launch.
+seo_title: Website Development Company | Deckbyte
+seo_description: Business websites that load fast on phones, show up on Google and bring in enquiries. Fixed quote and support after launch.
 updated: 2026-11-26
 audience:
-  - Shops and local businesses
+  - Shops and service businesses
   - Clinics and hospitals
   - Schools and training institutes
   - Travel agencies
@@ -45,7 +45,7 @@ Company websites, landing pages for an offer or a campaign, profile sites for do
 
 We pick the tools to suit the job. A seven page business site does not need a heavy framework, and a site with logins and dashboards does. Either way we write clean pages, compress images and test on real phones before anything goes live.
 
-We start from the small screen because that is where most people looking for a local business will see it, often outdoors and often on a slow connection.
+We start from the small screen because that is where most people looking for a business will see it, often outdoors and often on a slow connection.
 
 ## Built to be found
 
@@ -57,4 +57,4 @@ Your logo, a description of the business, some photos and a list of the question
 
 ## After launch
 
-Prices change, offers end and domains expire. We can handle updates for you or train you to do them yourself. Wondering about cost? Read [how much a business website costs in Kerala](/blog/website-cost-kerala/).
+Prices change, offers end and domains expire. We can handle updates for you or train you to do them yourself. Wondering about cost? Read [how much a business website costs](/blog/website-cost-kerala/).

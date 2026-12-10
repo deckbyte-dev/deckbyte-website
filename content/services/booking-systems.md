@@ -3,8 +3,8 @@ title: Booking and Reservation Systems
 short: Online booking for hotels, homestays, clinics, salons and rentals, with payments and confirmations.
 order: 3
 icon: calendar
-seo_title: Hotel and Booking Website Development in Kerala | Deckbyte
-seo_description: Booking and reservation systems for hotels, homestays, clinics and rentals, with live availability and online payment. Built in Thrissur.
+seo_title: Hotel and Booking Website Development | Deckbyte
+seo_description: Booking and reservation systems for hotels, homestays, clinics and rentals, with live availability and online payment.
 updated: 2026-11-26
 audience:
   - Hotels and resorts

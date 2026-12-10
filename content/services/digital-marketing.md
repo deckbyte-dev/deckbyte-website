@@ -1,20 +1,20 @@
 ---
 title: Digital Marketing
-short: Local search, Google Business Profile, social media and ads that bring in nearby customers.
+short: Search, Google Business Profile, social media and ads that bring in the right customers.
 order: 5
 icon: megaphone
-seo_title: Digital Marketing in Thrissur, Kerala | Deckbyte
-seo_description: Local SEO, Google Business Profile, social media and ads for businesses in Thrissur and Kerala. Clear reports and no inflated promises.
+seo_title: Digital Marketing and SEO | Deckbyte
+seo_description: SEO, Google Business Profile, social media and ads for businesses. Clear reports and no inflated promises.
 updated: 2026-11-26
 audience:
-  - Local shops and service businesses
+  - Shops and service businesses
   - Clinics and wellness centres
   - Hotels and homestays
   - Training institutes
   - Online stores
 includes:
   - Google Business Profile setup and regular care
-  - Local search work on your website
+  - Search optimisation work on your website
   - A social media design and posting calendar
   - Google and Meta ads set up with a budget you control
   - A monthly report in plain language
@@ -32,7 +32,7 @@ faq:
 ---
 ## Be easy to find, then give people a reason to call
 
-For a local business the most useful marketing is often the least glamorous. A complete Google Business Profile with correct hours, photos and reviews. A website that answers the questions people ask. A phone number that is easy to tap. Everything else builds on that.
+For most businesses the most useful marketing is often the least glamorous. A complete Google Business Profile with correct hours, photos and reviews. A website that answers the questions people ask. A phone number that is easy to tap. Everything else builds on that.
 
 ## Search
 

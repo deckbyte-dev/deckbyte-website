@@ -313,9 +313,9 @@ class Site:
                 title = f"{label} {name} | {site['name']} Blog"
                 if len(title) > 60:
                     title = f"{name} | {site['name']}"
-                description = f"{label} {name}: practical notes from {site['name']} for business owners in Kerala and across India."
+                description = f"{label} {name}: practical notes from {site['name']} for business owners."
                 if len(description) > 155:
-                    description = f"{label} {name} on the {site['name']} blog, written for business owners in Kerala and India."[:155]
+                    description = f"{label} {name} on the {site['name']} blog, written for business owners."[:155]
                 if kind == "category":
                     description = description.replace("practical notes", "articles and notes")
                 listed = len(docs) >= 2

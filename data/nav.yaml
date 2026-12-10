@@ -38,5 +38,5 @@ footer:
           href: /privacy-policy/
         - label: Terms
           href: /terms/
-  blurb: Web development and design from Kodungallur, Thrissur, Kerala.
+  blurb: Web development and design for businesses worldwide.
   copyright: "Copyright {{ year }} {{ site.legal_name }}. All rights reserved."

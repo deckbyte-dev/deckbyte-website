@@ -1,6 +1,6 @@
 ---
-seo_title: About Deckbyte | Web and Design Company in Kerala
-seo_description: Deckbyte is a small web development and design company in Kodungallur, Thrissur. Meet the team and see how we work with clients.
+seo_title: About Deckbyte | Web Development and Design Company
+seo_description: Meet the team behind Deckbyte, a web development and design company, and see how we work with clients.
 updated: 2026-11-26
 schema: [AboutPage]
 ---

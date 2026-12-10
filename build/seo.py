@@ -30,7 +30,7 @@ def organization(site: dict) -> dict:
             "contactType": "sales",
             "telephone": site["phone_e164"],
             "email": site["email"],
-            "areaServed": "IN",
+            "areaServed": ["GB", "QA", "AE", "IN"],
         },
     }
     same_as = [v for v in site["social"].values() if v]
@@ -83,7 +83,7 @@ def local_business(site: dict) -> dict:
 
 
 def areas() -> list:
-    return [{"@type": "Country", "name": "India"}, {"@type": "State", "name": "Kerala"}]
+    return [{"@type": "Country", "name": n} for n in ("United Kingdom", "Qatar", "United Arab Emirates", "India")]
 
 
 def breadcrumb(site: dict, crumbs: list) -> dict:

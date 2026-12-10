@@ -7,7 +7,7 @@ items:
   - title: Keep it simple
     text: Fewer pages, clearer words and one obvious next step for the visitor. Most sites get better when something is taken out.
   - title: Phones come first
-    text: Most visitors to a local business site arrive on a phone, so we design for the small screen first and then scale up.
+    text: Most visitors to a business site arrive on a phone, so we design for the small screen first and then scale up.
   - title: Stay after launch
     text: A website needs looking after. Domains expire, software needs updates and prices change. We stay available for all of that.
 ---

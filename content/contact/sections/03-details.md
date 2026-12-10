@@ -8,4 +8,4 @@ heading: Reach us directly
 
 **Location:** Kodungallur, Thrissur, Kerala 680666, India
 
-We work with clients across Kerala and the rest of India, so you do not need to be nearby.
+We work with clients wherever they are, so you do not need to be nearby.

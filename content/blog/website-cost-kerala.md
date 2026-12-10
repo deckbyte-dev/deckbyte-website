@@ -1,13 +1,13 @@
 ---
-title: How Much Does a Business Website Cost in Kerala?
-seo_title: "Business Website Cost in Kerala: What You Pay For"
-seo_description: What decides the price of a business website in Kerala, what a fair quote should include, and the questions to ask before you pay.
+title: How Much Does a Business Website Cost?
+seo_title: "Business Website Cost: What You Pay For"
+seo_description: What decides the price of a business website, what a fair quote should include, and the questions to ask before you pay.
 description: Why website prices vary so much, what you are really paying for, and how to compare quotes without getting confused.
 date: 2026-11-26
 updated: 2026-11-26
 author: Mohammed Noufal
 category: Websites
-tags: [website cost, kerala, business website, quotes]
+tags: [website cost, business website, quotes]
 thumbnail: /static/blog-thumbnails/website-cost-kerala.webp
 thumbnail_alt: A quote document and a calculator on a desk next to a laptop showing a website
 ---

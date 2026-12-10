@@ -1,13 +1,13 @@
 ---
 title: How to Choose a Domain Name for Your Business
 seo_title: How to Choose a Domain Name for Your Business
-seo_description: Practical tips on picking a business domain name in India, including .in versus .com, spelling, renewals and who should own it.
+seo_description: Practical tips on picking a business domain name, including country domains versus .com, spelling, renewals and who should own it.
 description: What to think about before you register a domain, and the mistakes that are hard to undo later.
 date: 2026-12-24
 updated: 2026-12-24
 author: Mohammed Noufal
 category: Domains and hosting
-tags: [domain name, .in, .com, business email]
+tags: [domain name, .com, business email]
 thumbnail: /static/blog-thumbnails/choosing-a-domain-name.webp
 thumbnail_alt: A browser address bar with a business domain name typed in
 ---
@@ -21,9 +21,9 @@ The best test is the phone test. Say the address to a friend and ask them to typ
 
 Shorter names are easier to remember and to type on a phone. Avoid hyphens and numbers unless they are part of your brand. Avoid spellings that are clever but easy to get wrong. If your business name is long, see whether a shortened form works.
 
-## .in, .com or something else
+## .com, a country domain or something else
 
-A .in domain suits a business that serves customers in India. A .com is familiar worldwide and is a good choice if you have customers abroad or plan to. If your budget allows, register both and point one to the other. People often type .com out of habit, and you do not want them landing on someone else's site.
+A country domain such as .in or .co.uk suits a business that serves customers in one country. A .com is familiar worldwide and is a good choice if you have customers in several countries or plan to. If your budget allows, register both and point one to the other. People often type .com out of habit, and you do not want them landing on someone else's site.
 
 ## Check before you commit
 
@@ -46,7 +46,7 @@ Some owners register for several years at a time. It costs a little more at once
 
 ## Business email
 
-Once you own a domain, use it for email. An address such as name@yourbusiness.in looks more trustworthy than one from a free service, and it stays with the business if people leave. Ask whoever sets it up to help you move old messages across.
+Once you own a domain, use it for email. An address such as name@yourbusiness.com looks more trustworthy than one from a free service, and it stays with the business if people leave. Ask whoever sets it up to help you move old messages across.
 
 ## Beware of unexpected renewal notices
 

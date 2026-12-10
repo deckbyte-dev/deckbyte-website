@@ -1,6 +1,6 @@
 ---
-seo_title: Web Development and Design Services in Kerala | Deckbyte
-seo_description: Website development, online stores, booking systems, branding, digital marketing, apps and hosting from Deckbyte in Thrissur, Kerala.
+seo_title: Web Development and Design Services | Deckbyte
+seo_description: Website development, online stores, booking systems, branding, digital marketing, apps and hosting from one team at Deckbyte.
 updated: 2026-11-26
 heading: Services
 intro: Websites, stores, apps and the design and hosting that go with them.

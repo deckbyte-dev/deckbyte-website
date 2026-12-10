@@ -3,8 +3,8 @@ title: Hosting, Domains and Email
 short: Domain registration, hosting, SSL and business email, set up and looked after for you.
 order: 8
 icon: server
-seo_title: Hosting and Domain Registration in Kerala | Deckbyte
-seo_description: Domain registration, fast hosting, SSL and business email set up and managed for you, all registered in your name. Deckbyte, Thrissur.
+seo_title: Hosting and Domain Registration | Deckbyte
+seo_description: Domain registration, fast hosting, SSL and business email set up and managed for you, all registered in your name.
 updated: 2026-11-26
 audience:
   - Anyone launching a new website
@@ -25,10 +25,10 @@ faq:
     a: Yes. You are the registered owner, and we are listed as the contact only if you ask us to manage it. If you ever want to move it, we help.
   - q: What happens if my site goes down?
     a: Our monitoring tells us, we look into it, and we let you know what happened and when it was fixed.
-  - q: Should I get a .in or a .com domain?
-    a: Both work. A .in suits a business serving India and a .com suits one with customers abroad. If your budget allows, register both and point them to the same site. More in [how to choose a domain name](/blog/choosing-a-domain-name/).
+  - q: Should I get a .com or a country domain?
+    a: Both work. A country domain such as .in or .co.uk suits a business serving one country and a .com suits one with customers in several. If your budget allows, register both and point them to the same site. More in [how to choose a domain name](/blog/choosing-a-domain-name/).
   - q: Why do I need a business email address?
-    a: An address like name@yourbusiness.in looks more trustworthy than a free email address, and customers notice. It also stays with the business when staff change.
+    a: An address like name@yourbusiness.com looks more trustworthy than a free email address, and customers notice. It also stays with the business when staff change.
 ---
 ## The parts nobody wants to think about
 

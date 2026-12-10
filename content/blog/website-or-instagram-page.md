@@ -11,7 +11,7 @@ tags: [instagram, website, small business, google]
 thumbnail: /static/blog-thumbnails/website-or-instagram-page.webp
 thumbnail_alt: A phone showing an Instagram profile next to a laptop showing a business website
 ---
-Plenty of small businesses in Kerala run entirely on Instagram and WhatsApp. Customers see the posts, send a message, and the order is taken in chat. It works, and for some businesses it is enough.
+Plenty of small businesses run entirely on Instagram and WhatsApp. Customers see the posts, send a message, and the order is taken in chat. It works, and for some businesses it is enough.
 
 So is a website worth the effort? Often yes, though not for the reasons people usually hear. Here is an honest look at both.
 
@@ -23,7 +23,7 @@ Instagram is where people already spend time, so you do not have to pull them to
 
 **You do not own it.** The account, the followers and the reach all depend on a platform that can change its rules. Accounts get restricted, hacked or deleted, and the reach of your posts can drop when the algorithm changes. A business built only on one account has a single point of failure.
 
-**It is hard to find through search.** People who look for "bakery near me" or "interior designer in Thrissur" use Google. Social profiles are harder to find in those searches than a website with the right pages and a Google Business Profile.
+**It is hard to find through search.** People who look for "bakery near me" or "interior designer in my city" use Google. Social profiles are harder to find in those searches than a website with the right pages and a Google Business Profile.
 
 **It buries information.** Prices, opening hours, your address, your services and your policies end up scattered across old posts, highlights and messages. Customers ask the same questions again and again.
 
@@ -58,4 +58,4 @@ You do not need a large site. For many small businesses, five or six pages are e
 
 If you are just starting, still testing whether the idea works, sell mainly to people who already know you, and have no need for search traffic, then it is fine to wait. Put your effort into posting and into your first customers. When you start getting questions you answer repeatedly, or customers ask for a website, it is time.
 
-If you are at that point, our [website development](/services/web-development/) page explains how we work, and you can read [what a business website costs in Kerala](/blog/website-cost-kerala/) before you ask for a quote.
+If you are at that point, our [website development](/services/web-development/) page explains how we work, and you can read [what a business website costs](/blog/website-cost-kerala/) before you ask for a quote.
