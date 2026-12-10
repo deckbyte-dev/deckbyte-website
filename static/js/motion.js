@@ -105,16 +105,6 @@
   addEventListener('resize', queue);
   frame();
 
-  /* Local time in Kodungallur */
-  var clock = document.querySelector('[data-clock]');
-  if (clock && window.Intl) {
-    var time = new Intl.DateTimeFormat('en-IN', { timeZone: 'Asia/Kolkata', hour: '2-digit', minute: '2-digit', second: '2-digit' });
-    var tick = function () { clock.textContent = time.format(new Date()); };
-    tick();
-    setInterval(tick, 1000);
-    clock.parentElement.hidden = false;
-  }
-
   if (!mouse) return;
 
   /* Light that follows the pointer */

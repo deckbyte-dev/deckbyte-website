@@ -167,8 +167,6 @@ body:has(.header.open) { overflow: hidden; }
 .social { display: flex; gap: 0.4rem; list-style: none; }
 .social a { display: grid; place-items: center; width: 2.75rem; height: 2.75rem; border: 1px solid var(--line); transition: background-color 0.3s, border-color 0.3s, translate 0.4s var(--ease); }
 .social a:hover { background: var(--crimson); border-color: var(--crimson); translate: 0 -4px; }
-.footer-clock { display: flex; align-items: center; gap: 0.7rem; color: var(--muted); font-variant-numeric: tabular-nums; }
-.footer-clock[hidden] { display: none; }
 .pulse { width: 0.5rem; height: 0.5rem; background: var(--crimson-hot); animation: pulse 1.8s steps(2, jump-none) infinite; }
 @keyframes pulse { 50% { opacity: 0.2; } }
 .footer-giant { padding-block: clamp(2.5rem, 5vw, 4.5rem) 1.5rem; }
