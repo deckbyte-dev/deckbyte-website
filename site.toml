@@ -6,7 +6,7 @@
 name = "Deckbyte"
 legal_name = "Deckbyte Technologies"
 url = "https://deckbyte.in"
-tagline = "Web development and design from Kodungallur, Kerala"
+tagline = "Web development and design for growing businesses"
 language = "en-IN"
 locale = "en_IN"
 theme_color = "#000000"                        # browser UI colour, change if the design needs another
@@ -46,7 +46,6 @@ instagram = "https://www.instagram.com/deckbyte.in"   # CONFIRM handle
 x = "https://x.com/deckbyte"                          # CONFIRM handle
 dribbble = ""                                         # CONFIRM, the old site had a mistyped dribble.com link
 linkedin = ""
-github = "https://github.com/deckbyte-dev"            # CONFIRM org is created and public
 youtube = ""
 
 [analytics]
