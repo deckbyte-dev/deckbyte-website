@@ -195,7 +195,7 @@ body:has(.header.open) { overflow: hidden; }
   .cursor { display: block; position: fixed; left: 0; top: 0; z-index: 250; pointer-events: none; opacity: 0; transition: opacity 0.3s; }
   .cursor.on { opacity: 1; }
   .cursor.hide { opacity: 0; }
-  .cursor span { position: absolute; display: grid; place-items: center; width: 10px; height: 10px; translate: -50% -50%; background: var(--white); mix-blend-mode: difference; font-size: 0.75rem; font-weight: 600; letter-spacing: 0.04em; color: transparent; white-space: nowrap; transition: width 0.4s var(--ease), height 0.4s var(--ease), rotate 0.4s var(--ease), background-color 0.3s; }
-  .cursor.link span { width: 38px; height: 38px; rotate: 45deg; }
+  .cursor span { position: absolute; display: grid; place-items: center; width: 10px; height: 10px; translate: -50% -50%; border-radius: 50%; background: var(--white); mix-blend-mode: difference; font-size: 0.75rem; font-weight: 600; letter-spacing: 0.04em; color: transparent; white-space: nowrap; transition: width 0.4s var(--ease), height 0.4s var(--ease), rotate 0.4s var(--ease), background-color 0.3s; }
+  .cursor.link span { width: 38px; height: 38px; }
   .cursor.label span { width: 76px; height: 76px; background: var(--crimson); mix-blend-mode: normal; color: var(--white); }
 }

@@ -154,7 +154,7 @@
     vy += (py - vy) * 0.12;
     cursor.style.transform = 'translate3d(' + cx + 'px,' + cy + 'px,0)';
     if (preview) {
-      preview.style.transform = 'translate3d(' + Math.min(vx + 200, innerWidth - 150) + 'px,' + vy + 'px,0)';
+      preview.style.translate = Math.min(vx + 200, innerWidth - 150) + 'px ' + vy + 'px';
       set(preview, '--lean', Math.max(-14, Math.min(14, lag * 0.9)).toFixed(2) + 'deg');
     }
     running = Math.abs(px - vx) + Math.abs(py - vy) + Math.abs(px - cx) > 0.3;
